@@ -1,0 +1,25 @@
+# Secrets (NEVER UPLOAD THIS)
+.env
+
+# Python System Files
+__pycache__/
+*.py[cod]
+
+# Virtual Environment (Heavy)
+venv/
+.venv/
+
+# Local Database (We regenerate this with ingest.py)
+vector_store/
+
+# Mac System Files
+.DS_Store
+
+# Docker temporary files
+.docker/
+
+# added for clean commits
+.ipynb_checkpoints/
+*.pid
+node_modules/
+commit_dates.txt
